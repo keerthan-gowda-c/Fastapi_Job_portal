@@ -22,7 +22,23 @@ https://github.com/keerthan-gowda-c/Fastapi_Job_portal
 ![Home](screenshots/home.png)
 
 ## Login Page
-![Login](screenshots/login.png)
+## Login Page
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/recruiter-login.png" width="400" alt="Recruiter Login"/>
+      <br/>
+      <b>Recruiter Login</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/jobseeker-login.png" width="400" alt="JobSeeker Login"/>
+      <br/>
+      <b>JobSeeker Login</b>
+    </td>
+  </tr>
+</table>
+
 
 ## Jobs Page
 ![Jobs](screenshots/jobs.png)
