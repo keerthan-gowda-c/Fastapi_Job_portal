@@ -161,6 +161,7 @@ https://github.com/keerthan-gowda-c/Fastapi_Job_portal
 - CSS3
 - Bootstrap
 - Axios
+- Zustand
 
 ---
 
