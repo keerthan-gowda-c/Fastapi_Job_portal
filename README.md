@@ -22,8 +22,6 @@ https://github.com/keerthan-gowda-c/Fastapi_Job_portal
 ![Home](screenshots/home.png)
 
 ## Login Page
-## Login Page
-
 <table>
   <tr>
     <td align="center">
@@ -40,20 +38,59 @@ https://github.com/keerthan-gowda-c/Fastapi_Job_portal
 </table>
 
 
-## Jobs Page
-![Jobs](screenshots/jobs.png)
+## Jobs & Companies Page
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/jobs.png" width="400" alt="Jobs"/>
+      <br/>
+      <b>Jobs </b>
+    </td>
+    <td align="center">
+      <img src="screenshots/companies.png" width="400" alt="Companies"/>
+      <br/>
+      <b>Companies</b>
+    </td>
+  </tr>
+</table>
 
 ## Recruiter Dashboard
 ![Recruiter Dashboard](screenshots/recruiter-dashboard.png)
 
-## Recruiter Job Applications
-![Recruiter Applications](screenshots/recruiter-applications.png)
+## Recruiter Jobs and Job Applications
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/recruiter-jobs.png" width="400" alt="Recruiter Jobs"/>
+      <br/>
+      <b>Recruiter Jobs</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/recruiter-applications.png" width="400" alt="Recruiter Applications"/>
+      <br/>
+      <b>Recruiter Applications</b>
+    </td>
+  </tr>
+</table>
 
 ## Jobseeker Dashboard
 ![Jobseeker Dashboard](screenshots/jobseeker-dashboard.png)
 
-## Jobseeker Applications
-![Jobseeker Applications](screenshots/jobseeker-applications.png)
+## Jobseeker Profile and Job Applications
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/jobseeker-profile.png" width="400" alt="Jobseeker Profile"/>
+      <br/>
+      <b>Jobseeker Profile</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/jobseeker-applications.png" width="400" alt="JobSeeker Applications"/>
+      <br/>
+      <b>Jobseeker Applications</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
